@@ -1,0 +1,17 @@
+{
+  "name": "kilatkita-backend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "KilatKita API - Neon PostgreSQL, Vercel, Midtrans, Digiflazz",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "ws": "^8.18.0"
+  }
+}
